@@ -2,7 +2,7 @@
 # -*- coding: utf-8 -*-
 """
 WEB SCRAPPING SELENIUM METACRITIC (PROYECTO ATD)
-Sacar la lista con cada videojuego --> MEJORES 500 VIDEOJUEGOS DE METACRITIC (USER SCORE HIGH-LOW)
+Sacar la lista con cada videojuego --> MEJORES 500 VIDEOJUEGOS DE METACRITIC (CRITIC SCORE HIGH-LOW)
 """
 
 import json
