@@ -162,6 +162,8 @@ def _leer_ficha(slug):
 # Busca un título en la búsqueda de Backloggd y devuelve los slugs de las fichas encontradas.
 # Así se localizan juegos con sufijos en la URL (remakes, ediciones). Conexión: la usa
 # buscar_en_backloggd.
+
+### BLOQUE GENERADO POR IA ### GEMINI -4
 def _slugs_por_busqueda(titulo):
     limpio = re.sub(r"[^\w\s]", " ", titulo)
     url = f"https://backloggd.com/search/games/{quote(limpio.strip())}/"
@@ -175,6 +177,8 @@ def _slugs_por_busqueda(titulo):
         if m and m.group(1) not in slugs:
             slugs.append(m.group(1))
     return slugs
+
+### FIN BLOQUE GENERADO POR IA ###
 
 
 # Reúne candidatos (excepciones manuales, resultados de la búsqueda de Backloggd y slugs generados
